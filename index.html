@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - Sem Kos</title>
+
+<style>
+body {
+  margin:0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg,#e8eaf6,#e0f2f1);
+}
+header {
+  background:white;
+  padding:15px;
+  text-align:center;
+  position:sticky;
+  top:0;
+}
+button {
+  padding:10px 20px;
+  margin:5px;
+  border:none;
+  border-radius:20px;
+  background:#5c6bc0;
+  color:white;
+  cursor:pointer;
+}
+button:hover { opacity:0.8 }
+.section {
+  display:none;
+  max-width:900px;
+  margin:30px auto;
+  background:white;
+  padding:30px;
+  border-radius:20px;
+}
+.active { display:block }
+.card {
+  background:#f5f5f5;
+  padding:20px;
+  border-radius:15px;
+  margin-top:20px;
+}
+canvas { margin-top:20px }
+</style>
+</head>
+
+<body>
+
+<header>
+  <button onclick="show('home')">Home</button>
+  <button onclick="show('competenties')">Competenties</button>
+  <button onclick="show('skills')">Skills</button>
+  <button onclick="show('projecten')">Projecten</button>
+</header>
+
+<!-- HOME -->
+<div id="home" class="section active">
+<h1>Over mij</h1>
+<p>Mijn naam is Sem Kos. Dit portfolio is gemaakt voor school en laat mijn ontwikkeling en projecten zien binnen het vak.</p>
+
+<div class="card">
+<strong>Leerlingnummer:</strong> 154939<br>
+<strong>Email:</strong> 154939@edu.ja.nl
+</div>
+</div>
+
+<!-- COMPETENTIES -->
+<div id="competenties" class="section">
+<h1>Competenties</h1>
+<p>Hieronder is mijn ontwikkeling te zien in verschillende vaardigheden binnen het vak.</p>
+
+<canvas id="chart" width="400" height="200"></canvas>
+
+<div class="card">
+<h3>Tops</h3>
+<p>Ik kan nu beter samen werken dan eerst en veel beter plannen.</p>
+
+<h3>Tips</h3>
+<p>Proberen gefocussed te blijven op elk moment.</p>
+</div>
+</div>
+
+<!-- SKILLS -->
+<div id="skills" class="section">
+<h1>Skills</h1>
+
+<div class="card">
+<h3>Oude projecten</h3>
+<p>heb ik van geleerd om samen te werken</p>
+</div>
+
+<div class="card">
+<h3>Spel: Evenwicht</h3>
+<p>Ik heb hier geleerd hoe ik om moest gaan met materialen en vooral de 3d printer en hoe je de taken tussen 2 goed kan verdelen.</p>
+</div>
+
+<div class="card">
+<h3>Nieuwe skills</h3>
+<p>Ik heb dit jaar geleerd om te plannen en nog beter samen te werken en ook met zulke lange projecten proberen de focus erbij te houden.</p>
+</div>
+</div>
+
+<!-- PROJECTEN -->
+<div id="projecten" class="section">
+<h1>Projecten</h1>
+
+<div class="card">
+<h2>Knikkerbaan</h2>
+<p><strong>Groep:</strong> Mathijn, Jermie, Roan</p>
+<p><strong>Opdracht:</strong> Maak een knikkerbaan waarbij de knikker zo lang mogelijk blijft rollen.</p>
+<p><strong>Mijn rol:</strong> karton snijden en meten</p>
+<p><strong>Wat ging goed:</strong> De baan werkte goed en bleef lang doorgaan.</p>
+<p><strong>Wat kon beter:</strong> De samenwerking kon soms beter.</p>
+<p><strong>Wat heb ik geleerd:</strong> Samenwerken en creatief denken.</p>
+</div>
+
+<div class="card">
+<h2>Brandweerproject</h2>
+<p><strong>Groep:</strong> Sitze, Stein</p>
+<p><strong>Opdracht:</strong> Ontwerp een oplossing rondom brandveiligheid.</p>
+<p><strong>Mijn rol:</strong> Ik hielp met het bedenken en maken van het ontwerp.</p>
+<p><strong>Wat ging goed:</strong> Goede samenwerking en duidelijk plan.</p>
+<p><strong>Wat kon beter:</strong> Beter plannen.</p>
+<p><strong>Wat heb ik geleerd:</strong> Probleem oplossen en samenwerken.</p>
+</div>
+
+<div class="card">
+<h2>Insectenhotel</h2>
+<p><strong>Groep:</strong> Tim, Dylan</p>
+<p><strong>Opdracht:</strong> Maak een insectenhotel voor verschillende insecten.</p>
+<p><strong>Mijn rol:</strong> Ik hielp met bouwen en materiaal kiezen.</p>
+<p><strong>Wat kon beter:</strong> Werk nakijken en inleveren</p>
+<p><strong>Wat ging goed:</strong> Stevig en bruikbaar eindproduct.</p>
+<p><strong>Wat heb ik geleerd:</strong> Duurzaam bouwen en ontwerpen.</p>
+</div>
+
+<div class="card">
+<h2>Spel: Evenwicht</h2>
+<p><strong>Groep:</strong> Steyn</p>
+<p><strong>Opdracht:</strong> Maak een spel met balans en verschillende onderdelen.</p>
+<p><strong>Mijn rol:</strong> Ik hielp met ontwerp en uitvoering.</p>
+<p><strong>Wat ging goed:</strong> Creatief idee en goed werkend spel.</p>
+<p><strong>Wat kon beter:</strong> niets</p>
+<p><strong>Wat heb ik geleerd:</strong> Ontwerpen, samenwerken en technische vaardigheden.</p>
+</div>
+
+</div>
+
+<script>
+function show(id){
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+
+// simpele grafiek
+const c = document.getElementById('chart');
+const ctx = c.getContext('2d');
+const data = [7,5,6,8,6];
+const labels = ['Samenwerken','Plannen','Doorzetten','Creativiteit','Zelfstandig'];
+
+ctx.beginPath();
+for(let i=0;i<data.length;i++){
+  ctx.lineTo(i*80+40,200-data[i]*15);
+}
+ctx.stroke();
+
+for(let i=0;i<data.length;i++){
+  ctx.fillText(labels[i], i*80+20, 190);
+}
+</script>
+
+</body>
+</html>
