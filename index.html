@@ -6,170 +6,579 @@
 <title>Portfolio - Sem Kos</title>
 
 <style>
-body {
+*{
   margin:0;
-  font-family: Arial, sans-serif;
-  background: linear-gradient(135deg,#e8eaf6,#e0f2f1);
+  padding:0;
+  box-sizing:border-box;
 }
-header {
+
+body{
+  font-family:Arial, sans-serif;
+  background:linear-gradient(135deg,#dfe9f3,#ffffff);
+  color:#222;
+}
+
+header{
   background:white;
-  padding:15px;
-  text-align:center;
+  padding:20px;
   position:sticky;
   top:0;
+  z-index:100;
+  box-shadow:0 2px 10px rgba(0,0,0,0.1);
+  text-align:center;
 }
-button {
-  padding:10px 20px;
-  margin:5px;
+
+header h1{
+  margin-bottom:15px;
+  color:#3949ab;
+}
+
+button{
+  padding:12px 22px;
   border:none;
-  border-radius:20px;
+  border-radius:25px;
   background:#5c6bc0;
   color:white;
   cursor:pointer;
+  margin:5px;
+  transition:0.2s;
+  font-size:15px;
 }
-button:hover { opacity:0.8 }
-.section {
+
+button:hover{
+  transform:scale(1.05);
+  opacity:0.9;
+}
+
+.section{
   display:none;
-  max-width:900px;
-  margin:30px auto;
-  background:white;
+  max-width:1100px;
+  margin:40px auto;
   padding:30px;
-  border-radius:20px;
+  background:white;
+  border-radius:25px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.08);
 }
-.active { display:block }
-.card {
-  background:#f5f5f5;
-  padding:20px;
+
+.active{
+  display:block;
+}
+
+h1{
+  margin-bottom:20px;
+  color:#3949ab;
+}
+
+h2{
+  margin-bottom:15px;
+  color:#5c6bc0;
+}
+
+.card{
+  background:#f7f7f7;
+  padding:25px;
+  border-radius:20px;
+  margin-top:25px;
+  transition:0.2s;
+}
+
+.card:hover{
+  transform:translateY(-3px);
+}
+
+ul{
+  margin-left:20px;
+  margin-top:10px;
+}
+
+.project-buttons{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.project-year{
+  display:none;
+}
+
+.active-year{
+  display:block;
+}
+
+canvas{
+  background:white;
   border-radius:15px;
   margin-top:20px;
 }
-canvas { margin-top:20px }
+
+.info-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+}
+
+.skill-box{
+  background:#eef2ff;
+  padding:20px;
+  border-radius:15px;
+  margin-top:15px;
+}
+
+footer{
+  text-align:center;
+  padding:30px;
+  color:#666;
+}
 </style>
 </head>
 
 <body>
 
 <header>
-  <button onclick="show('home')">Home</button>
-  <button onclick="show('competenties')">Competenties</button>
-  <button onclick="show('skills')">Skills</button>
-  <button onclick="show('projecten')">Projecten</button>
+<h1>Portfolio - Sem Kos</h1>
+
+<button onclick="show('home')">Home</button>
+<button onclick="show('persoonlijk')">Persoonlijk Profiel</button>
+<button onclick="show('competenties')">Competenties</button>
+<button onclick="show('skills')">Skills</button>
+<button onclick="show('projecten')">Projecten</button>
 </header>
 
 <!-- HOME -->
 <div id="home" class="section active">
+
 <h1>Over mij</h1>
-<p>Mijn naam is Sem Kos. Dit portfolio is gemaakt voor school en laat mijn ontwikkeling en projecten zien binnen het vak.</p>
+
+<p>
+Hallo, mijn naam is <strong>Sem Kos</strong>.
+Ik ben 15 jaar oud en geboren op 22 november 2010.
+Dit portfolio laat mijn ontwikkeling, projecten en vaardigheden zien binnen O&O.
+</p>
+
+<div class="info-grid">
 
 <div class="card">
-<strong>Leerlingnummer:</strong> 154939<br>
-<strong>Email:</strong> 154939@edu.ja.nl
+<h2>Persoonlijke informatie</h2>
+
+<p><strong>Naam:</strong> Sem Kos</p>
+<p><strong>Leeftijd:</strong> 15 jaar</p>
+<p><strong>Geboortedatum:</strong> 22 november 2010</p>
+<p><strong>Leerlingnummer:</strong> 154939</p>
+<p><strong>Email:</strong> 154939@edu.ja.nl</p>
+<p><strong>School:</strong> Jan Arentsz</p>
 </div>
+
+<div class="card">
+<h2>Hobby's</h2>
+
+<p>
+Mijn grootste hobby is programmeren.
+Ik vind het leuk om websites, scripts en kleine programma's te maken.
+</p>
+
+<ul>
+<li>Python</li>
+<li>JavaScript</li>
+<li>C#</li>
+</ul>
+
+<p style="margin-top:15px;">
+Naast programmeren vind ik gamen en nieuwe technologie interessant.
+</p>
+</div>
+
+</div>
+
+<div class="card">
+<h2>Toekomst</h2>
+
+<p>
+Later wil ik misschien iets doen met programmeren of technologie.
+Ik vind het leuk om problemen op te lossen en nieuwe dingen te leren.
+</p>
+</div>
+
+</div>
+
+<!-- PERSOONLIJK -->
+<div id="persoonlijk" class="section">
+
+<h1>Persoonlijk Profiel</h1>
+
+<div class="card">
+<h2>Waar ben ik goed in?</h2>
+
+<ul>
+<li>Samenwerken in een team</li>
+<li>Creatief nadenken</li>
+<li>Problemen oplossen</li>
+<li>Plannen en organiseren</li>
+<li>Technisch werken</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Wat wil ik verbeteren?</h2>
+
+<ul>
+<li>Beter gefocust blijven</li>
+<li>Nog beter plannen</li>
+<li>Sneller werken onder tijdsdruk</li>
+<li>Meer zelfvertrouwen krijgen bij presentaties</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Waar ben ik trots op?</h2>
+
+<p>
+Ik ben trots dat ik steeds beter ben geworden in samenwerken
+en plannen tijdens grote projecten.
+Ook ben ik trots op de projecten die ik samen met mijn groepjes heb gemaakt.
+</p>
+</div>
+
 </div>
 
 <!-- COMPETENTIES -->
 <div id="competenties" class="section">
-<h1>Competenties</h1>
-<p>Hieronder is mijn ontwikkeling te zien in verschillende vaardigheden binnen het vak.</p>
 
-<canvas id="chart" width="400" height="200"></canvas>
+<h1>Competenties</h1>
+
+<p>
+Hieronder staan mijn competenties en hoe ik mezelf heb ontwikkeld.
+</p>
+
+<canvas id="chart" width="800" height="350"></canvas>
 
 <div class="card">
-<h3>Tops</h3>
-<p>Ik kan nu beter samen werken dan eerst en veel beter plannen.</p>
 
-<h3>Tips</h3>
-<p>Proberen gefocussed te blijven op elk moment.</p>
+<h2>Tops</h2>
+
+<ul>
+<li>Ik werk beter samen dan eerst</li>
+<li>Ik kan beter plannen</li>
+<li>Ik neem meer verantwoordelijkheid</li>
+<li>Ik help vaker mee binnen een team</li>
+</ul>
+
+<h2 style="margin-top:20px;">Tips</h2>
+
+<ul>
+<li>Beter gefocust blijven tijdens lange projecten</li>
+<li>Nog beter vooruit plannen</li>
+<li>Werk vaker controleren voordat ik het inlever</li>
+</ul>
+
 </div>
+
 </div>
 
 <!-- SKILLS -->
 <div id="skills" class="section">
-<h1>Skills</h1>
 
-<div class="card">
-<h3>Oude projecten</h3>
-<p>heb ik van geleerd om samen te werken</p>
+<h1>Skills & Vaardigheden</h1>
+
+<div class="skill-box">
+<h2>Programmeren</h2>
+
+<p>
+Ik heb ervaring met Python, JavaScript en C#.
+Hiermee maak ik kleine programma's en websites.
+</p>
 </div>
 
-<div class="card">
-<h3>Spel: Evenwicht</h3>
-<p>Ik heb hier geleerd hoe ik om moest gaan met materialen en vooral de 3d printer en hoe je de taken tussen 2 goed kan verdelen.</p>
+<div class="skill-box">
+<h2>3D-printer</h2>
+
+<p>
+Ik heb geleerd hoe je veilig met een 3D-printer werkt
+en hoe je onderdelen goed ontwerpt.
+</p>
 </div>
 
-<div class="card">
-<h3>Nieuwe skills</h3>
-<p>Ik heb dit jaar geleerd om te plannen en nog beter samen te werken en ook met zulke lange projecten proberen de focus erbij te houden.</p>
+<div class="skill-box">
+<h2>Samenwerken</h2>
+
+<p>
+Door verschillende projecten ben ik beter geworden
+in communiceren en samenwerken.
+</p>
 </div>
+
+<div class="skill-box">
+<h2>Plannen</h2>
+
+<p>
+Ik heb geleerd hoe belangrijk een goede planning en een logboek zijn.
+</p>
+</div>
+
 </div>
 
 <!-- PROJECTEN -->
 <div id="projecten" class="section">
+
 <h1>Projecten</h1>
 
+<div class="project-buttons">
+<button onclick="showYear('jaar1')">Jaar 1</button>
+<button onclick="showYear('jaar2')">Jaar 2</button>
+<button onclick="showYear('jaar3')">Jaar 3</button>
+</div>
+
+<!-- JAAR 1 -->
+<div id="jaar1" class="project-year active-year">
+
 <div class="card">
+
 <h2>Knikkerbaan</h2>
+
 <p><strong>Groep:</strong> Mathijn, Jermie, Roan</p>
-<p><strong>Opdracht:</strong> Maak een knikkerbaan waarbij de knikker zo lang mogelijk blijft rollen.</p>
-<p><strong>Mijn rol:</strong> karton snijden en meten</p>
-<p><strong>Wat ging goed:</strong> De baan werkte goed en bleef lang doorgaan.</p>
-<p><strong>Wat kon beter:</strong> De samenwerking kon soms beter.</p>
-<p><strong>Wat heb ik geleerd:</strong> Samenwerken en creatief denken.</p>
+
+<p>
+<strong>Opdracht:</strong>
+Maak een knikkerbaan waarbij de knikker zo lang mogelijk blijft rollen.
+</p>
+
+<p><strong>Mijn rol:</strong>
+Karton meten, snijden en bouwen.
+</p>
+
+<p><strong>Wat ging goed:</strong>
+De knikkerbaan werkte goed en de knikker bleef lang rollen.
+</p>
+
+<p><strong>Wat kon beter:</strong>
+De samenwerking kon soms beter verlopen.
+</p>
+
+<p><strong>Wat heb ik geleerd:</strong>
+Samenwerken, meten en creatief denken.
+</p>
+
+<p><strong>Waar ben ik trots op:</strong>
+Dat de baan stevig was en goed werkte.
+</p>
+
 </div>
 
+</div>
+
+<!-- JAAR 2 -->
+<div id="jaar2" class="project-year">
+
 <div class="card">
+
 <h2>Brandweerproject</h2>
+
 <p><strong>Groep:</strong> Sitze, Stein</p>
-<p><strong>Opdracht:</strong> Ontwerp een oplossing rondom brandveiligheid.</p>
-<p><strong>Mijn rol:</strong> Ik hielp met het bedenken en maken van het ontwerp.</p>
-<p><strong>Wat ging goed:</strong> Goede samenwerking en duidelijk plan.</p>
-<p><strong>Wat kon beter:</strong> Beter plannen.</p>
-<p><strong>Wat heb ik geleerd:</strong> Probleem oplossen en samenwerken.</p>
+
+<p>
+<strong>Opdracht:</strong>
+Ontwerp een oplossing rondom brandveiligheid.
+</p>
+
+<p><strong>Mijn rol:</strong>
+Ik hielp met ideeën bedenken en bouwen.
+</p>
+
+<p><strong>Wat ging goed:</strong>
+Goede samenwerking en duidelijke taakverdeling.
+</p>
+
+<p><strong>Wat kon beter:</strong>
+Beter plannen en eerder beginnen.
+</p>
+
+<p><strong>Wat heb ik geleerd:</strong>
+Problemen oplossen en samenwerken.
+</p>
+
+<p><strong>Waar ben ik trots op:</strong>
+Dat het eindproduct goed werkte.
+</p>
+
 </div>
 
+</div>
+
+<!-- JAAR 3 -->
+<div id="jaar3" class="project-year">
+
 <div class="card">
+
 <h2>Insectenhotel</h2>
+
 <p><strong>Groep:</strong> Tim, Dylan</p>
-<p><strong>Opdracht:</strong> Maak een insectenhotel voor verschillende insecten.</p>
-<p><strong>Mijn rol:</strong> Ik hielp met bouwen en materiaal kiezen.</p>
-<p><strong>Wat kon beter:</strong> Werk nakijken en inleveren</p>
-<p><strong>Wat ging goed:</strong> Stevig en bruikbaar eindproduct.</p>
-<p><strong>Wat heb ik geleerd:</strong> Duurzaam bouwen en ontwerpen.</p>
+
+<p>
+<strong>Opdracht:</strong>
+Maak een insectenhotel voor verschillende insecten.
+</p>
+
+<p><strong>Mijn rol:</strong>
+Helpen bouwen en materialen kiezen.
+</p>
+
+<p><strong>Wat ging goed:</strong>
+Het insectenhotel was stevig en bruikbaar.
+</p>
+
+<p><strong>Wat kon beter:</strong>
+Werk beter controleren voor het inleveren.
+</p>
+
+<p><strong>Wat heb ik geleerd:</strong>
+Duurzaam ontwerpen en samenwerken.
+</p>
+
+<p><strong>Waar ben ik trots op:</strong>
+Dat het eindproduct netjes en stevig was.
+</p>
+
 </div>
 
 <div class="card">
+
 <h2>Spel: Evenwicht</h2>
+
 <p><strong>Groep:</strong> Steyn</p>
-<p><strong>Opdracht:</strong> Maak een spel met balans en verschillende onderdelen.</p>
-<p><strong>Mijn rol:</strong> Ik hielp met ontwerp en uitvoering.</p>
-<p><strong>Wat ging goed:</strong> Creatief idee en goed werkend spel.</p>
-<p><strong>Wat kon beter:</strong> niets</p>
-<p><strong>Wat heb ik geleerd:</strong> Ontwerpen, samenwerken en technische vaardigheden.</p>
+
+<p>
+<strong>Opdracht:</strong>
+Maak een spel met balans en verschillende onderdelen.
+</p>
+
+<p><strong>Mijn rol:</strong>
+Ontwerp maken en helpen bouwen.
+</p>
+
+<p><strong>Wat ging goed:</strong>
+Creatief idee en goed werkend spel.
+</p>
+
+<p><strong>Wat kon beter:</strong>
+Meer tijd nemen voor details.
+</p>
+
+<p><strong>Wat heb ik geleerd:</strong>
+Technisch werken en ontwerpen.
+</p>
+
+<p><strong>Waar ben ik trots op:</strong>
+Dat het spel goed werkte.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Project Fognet</h2>
+
+<p><strong>Groep:</strong> Dylan en Steyn</p>
+
+<p><strong>Opdrachtgever:</strong> Hoogheemraadschap</p>
+
+<p>
+<strong>Opdracht:</strong>
+Maak een fognet dat vocht uit de lucht opvangt
+en omzet in water.
+</p>
+
+<p>
+<strong>Mijn rol:</strong>
+Ik werkte aan de planning,
+hield het logboek bij
+en zorgde ervoor dat iedereen aan het werk bleef.
+</p>
+
+<p><strong>Cijfer product:</strong> 6.2</p>
+<p><strong>Cijfer proces:</strong> 6.0</p>
+
+<p><strong>Wat ging goed:</strong>
+De planning was goed geregeld
+en we werkten goed samen.
+</p>
+
+<p><strong>Wat kon beter:</strong>
+Ik had soms beter gefocust moeten blijven.
+</p>
+
+<p><strong>Wat heb ik geleerd:</strong>
+Plannen, samenwerken en verantwoordelijkheid nemen.
+</p>
+
+<p><strong>Waar ben ik trots op:</strong>
+Dat we een werkend fognet hebben gemaakt.
+</p>
+
 </div>
 
 </div>
+
+</div>
+
+<footer>
+Portfolio van Sem Kos - O&O
+</footer>
 
 <script>
+
 function show(id){
-  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+
+  document.querySelectorAll('.section').forEach(section=>{
+    section.classList.remove('active');
+  });
+
   document.getElementById(id).classList.add('active');
 }
 
-// simpele grafiek
+function showYear(id){
+
+  document.querySelectorAll('.project-year').forEach(year=>{
+    year.classList.remove('active-year');
+  });
+
+  document.getElementById(id).classList.add('active-year');
+}
+
+// Grafiek competenties
+
 const c = document.getElementById('chart');
 const ctx = c.getContext('2d');
-const data = [7,5,6,8,6];
-const labels = ['Samenwerken','Plannen','Doorzetten','Creativiteit','Zelfstandig'];
 
+const labels = [
+'Samenwerken',
+'Plannen',
+'Creativiteit',
+'Doorzetten',
+'Zelfstandig'
+];
+
+const data = [8,7,8,7,6];
+
+// lijnen
 ctx.beginPath();
+ctx.moveTo(60,300-data[0]*25);
+
 for(let i=0;i<data.length;i++){
-  ctx.lineTo(i*80+40,200-data[i]*15);
+
+  let x = i*140+60;
+  let y = 300-data[i]*25;
+
+  ctx.lineTo(x,y);
+
+  ctx.fillRect(x-3,y-3,6,6);
+
+  ctx.fillText(labels[i],x-30,320);
+
+  ctx.fillText(data[i],x-5,y-10);
 }
+
+ctx.lineWidth = 3;
+ctx.strokeStyle = "#5c6bc0";
 ctx.stroke();
 
-for(let i=0;i<data.length;i++){
-  ctx.fillText(labels[i], i*80+20, 190);
-}
 </script>
 
 </body>
